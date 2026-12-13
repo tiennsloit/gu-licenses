@@ -2,7 +2,7 @@
   "name": "gu-licenses",
   "version": "0.1.0",
   "private": true,
-  "description": "gu's licence server: seat check-in for org licences (license.getmarsic.cc, or a customer's own server).",
+  "description": "gu's licence server: seat check-in for org licences (licenses.getmarsic.cc, or a customer's own server).",
   "main": "server.js",
   "license": "UNLICENSED",
   "engines": { "node": ">=20" },

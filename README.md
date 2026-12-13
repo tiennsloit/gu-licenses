@@ -1,6 +1,6 @@
 # gu-licenses
 
-gu's licence server. A gu with a **check-in** org licence checks in with `license.getmarsic.cc`; a gu
+gu's licence server. A gu with a **check-in** org licence checks in with `licenses.getmarsic.cc`; a gu
 with an **own-server** licence checks in with this same program running on the customer's network.
 It counts seats and hands out 30-day seat leases signed with its own key.
 
